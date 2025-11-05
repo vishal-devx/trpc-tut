@@ -12,8 +12,6 @@ export default async function Home() {
 
 const users = await trpc.userList.query();
 
-console.log("Users: ", users)
-
 
   return (
    <div>
