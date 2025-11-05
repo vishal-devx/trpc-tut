@@ -12,12 +12,12 @@ export default async function Home() {
 
 const users = await trpc.userList.query();
 
-console.log("Users: ", users)
+console.log("Users of trpc: ", users)
 
 
   return (
    <div>
-    Hi there
+    Hi there, welcome 
    </div>
   );
 }
